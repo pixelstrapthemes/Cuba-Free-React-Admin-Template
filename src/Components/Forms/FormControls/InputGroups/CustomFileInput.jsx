@@ -1,0 +1,33 @@
+import { Card, CardBody, Col, Input, InputGroup, InputGroupText } from "reactstrap";
+import { CustomFileInputParagraph1, CustomFileInputTitle, CustomFormsParagraph2, FileUploadsCodeText, Submit, Upload, Verify } from "../../../../Constant";
+import { Btn } from "../../../../AbstractElements";
+import CommonHeaderWithPara from "../../../../CommonComponent/CommonHeaderWithPara";
+
+export default function CustomFileInput() {
+  return (
+    <Col xl={6}>
+      <Card className="height-equal">
+        <CommonHeaderWithPara heading={CustomFileInputTitle} 
+            subTitle={<>{CustomFileInputParagraph1} <code>{FileUploadsCodeText}.</code> {CustomFormsParagraph2}</>}/>
+        <CardBody className="main-custom-form input-group-wrapper">
+          <InputGroup>
+            <InputGroupText htmlFor="inputGroupFile01">{Upload}</InputGroupText>
+            <Input id="inputGroupFile01" type="file" />
+          </InputGroup>
+          <InputGroup>
+            <Input id="inputGroupFile02" type="file" />
+            <InputGroupText htmlFor="inputGroupFile02">{Verify}</InputGroupText>
+          </InputGroup>
+          <InputGroup>
+            <Btn color='success' id="inputGroupFileAddon03" outline><i className="icofont icofont-ui-copy"></i></Btn>
+            <Input id="inputGroupFile03" type="file" />
+          </InputGroup>
+          <InputGroup>
+            <Input id="inputGroupFile04" type="file" />
+            <Btn color='success' id="inputGroupFileAddon04" outline>{Submit}</Btn>
+          </InputGroup>
+        </CardBody>
+      </Card>
+    </Col>
+  );
+}

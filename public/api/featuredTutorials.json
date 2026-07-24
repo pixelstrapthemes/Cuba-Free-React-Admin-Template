@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "src": "faq/1.jpg",
+        "title": "Web Design",
+        "star": [
+            {"id": 1, "class": "fa-star"},
+            {"id": 2, "class": "fa-star"},
+            {"id": 3, "class": "fa-star"},
+            {"id": 4, "class": "fa-star"},
+            {"id": 5, "class": "fa-star"}
+        ]
+    },
+    {
+        "id": 2,
+        "src": "faq/2.jpg",
+        "title": "Web Development",
+        "star": [
+            {"id": 1, "class": "fa-star"},
+            {"id": 2, "class": "fa-star"},
+            {"id": 3, "class": "fa-star"},
+            {"id": 4, "class": "fa-star"},
+            {"id": 5, "class": "fa-star-o"}
+        ]
+    },
+    {
+        "id": 3,
+        "src": "faq/3.jpg",
+        "title": "UI Design",
+        "star": [
+            {"id": 1, "class": "fa-star"},
+            {"id": 2, "class": "fa-star"},
+            {"id": 3, "class": "fa-star"},
+            {"id": 4, "class": "fa-star"},
+            {"id": 5, "class": "fa-star"}
+        ]
+    },
+    {
+        "id": 4,
+        "src": "faq/4.jpg",
+        "title": "UX Design",
+        "star": [
+            {"id": 1, "class": "fa-star"},
+            {"id": 2, "class": "fa-star"},
+            {"id": 3, "class": "fa-star"},
+            {"id": 4, "class": "fa-star"},
+            {"id": 5, "class": "fa-star-half-o"}
+        ]
+    }
+]

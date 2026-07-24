@@ -1,0 +1,132 @@
+export const leftRibbonsData = [
+  {
+    id: 2,
+    ribbonClass: "wrapper",
+    typeClass: "clip",
+    color: "secondary",
+    text: "SAVE 50%",
+    paragraph: "The",
+    emText1: "ribbon and tag",
+    paragraph2:
+      "frequently appear together because they have similar features that capture attention and make wonderful spaces for vital information.",
+  },
+  {
+    id: 3,
+    ribbonClass: "vertical-left-wrapper",
+    spaceClass: "vertical-lp-space",
+    alertClass: "alert-light-light",
+    typeClass: "vertical-left",
+    color: "warning",
+    icon: "icofont icofont-love",
+    paragraph: "The",
+    emText1: "ribbons",
+    paragraph2:
+      "have also been utilised by certain inventive developers in the menu and navigation choices.The possibilities are endless when it comes to creativity.",
+  },
+  {
+    id: 4,
+    ribbonClass: "wrapper",
+    typeClass: "bookmark",
+    color: "info",
+    text: "Cashback 20%",
+    paragraph: "Although the majority of the",
+    emText1: "ribbon components",
+    paragraph2:
+      "on this list have static, straightforward styles, we have also gathered dynamic ribbons.",
+  },
+  {
+    id: 5,
+    ribbonClass: "wrapper-bottom",
+    spaceClass: "clip-bp-space",
+    alertClass: "alert-light-light",
+    typeClass: "clip-bottom",
+    color: "dark",
+    text: "40% OFF",
+    paragraph: "Edge",
+    emText1: "ribbon",
+    paragraph2: "among the most often used ",
+    emText2: "ribbon styles is CSS.",
+    paragraph3:
+      "This design's author provides you with a short piece of code that has room for several optional components and effects.",
+  },
+  {
+    id: 6,
+    ribbonClass: "vertical-left-wrapper",
+    spaceClass: "vertical-lp-space",
+    typeClass: "vertical-left ribbon-bookmark",
+    color: "danger",
+    icon: "icon-gift",
+    paragraph:
+      "The entire ribbon and other components seem clean since they were created entirely with CSS. You may utilize the",
+    emText1: "ribbons",
+    paragraph2: "as cards to deliver the material.",
+  },
+];
+
+export const rightRibbonsData = [
+  {
+    id: 2,
+    ribbonClass: "wrapper-right",
+    alertClass: "alert-light-light",
+    ribbonSubClass: "ribbon-clip-right ribbon-right",
+    color: "primary",
+    text: "SAVE 50%",
+    paragraph: "Since very early times,",
+    emText1: "ribbon designs",
+    paragraph2:
+      "have been a part of web design. There is a design for you in this collection, regardless of whether you use",
+    emText2: "CSS ribbons",
+    paragraph3: "to identify your items.",
+  },
+  {
+    id: 3,
+    ribbonClass: "vertical-right-wrapper",
+    spaceClass: "vertical-rp-space",
+    ribbonSubClass: "ribbon-bookmark ribbon-vertical-right",
+    color: "secondary",
+    icon: "icon-signal",
+    paragraph:
+      "The entire ribbon and other components seem clean since they were created entirely with CSS. You may utilize the",
+    emText1: "ribbons",
+    paragraph2: "as cards to deliver the material.",
+  },
+  {
+    id: 4,
+    ribbonClass: "wrapper",
+    ribbonSubClass: "ribbon-bookmark ribbon-right",
+    alertClass: "alert-light-light",
+    color: "warning",
+    text: "SAVE 20%",
+    paragraph: "Edge",
+    emText1: "ribbon",
+    paragraph2: "among the most often used",
+    emText2: "ribbon styles is CSS.",
+    paragraph3:
+      "This design's author provides you with a short piece of code that has room for several optional components and effects.",
+  },
+  {
+    id: 5,
+    ribbonClass: "wrapper-bottom",
+    spaceClass: "clip-bp-space",
+    ribbonSubClass: "ribbon-clip-bottom-right",
+    color: "success",
+    text: "Cashback 10%",
+    paragraph: "Although the majority of the",
+    emText1: "ribbon components",
+    paragraph2:
+      "on this list have static, straightforward styles, we have also gathered dynamic ribbons.",
+  },
+  {
+    id: 6,
+    ribbonClass: "vertical-right-wrapper",
+    spaceClass: "vertical-rp-space",
+    alertClass: "alert-light-light",
+    ribbonSubClass: "ribbon-vertical-right",
+    color: "danger",
+    icon: "fa fa-taxi",
+    paragraph: "The",
+    emText1: "ribbons",
+    paragraph2:
+      "have also been utilized by certain inventive developers in the menu and navigation choices. The possibilities are endless when it comes to creativity.",
+  },
+];

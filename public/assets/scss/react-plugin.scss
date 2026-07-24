@@ -1,0 +1,247 @@
+.simple-list {
+  .list-group-item {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+  }
+}
+
+// accordion style change
+
+.simple-Accordion {
+  .accordion-header {
+    .accordion-button {
+      background-color: $light-primary;
+      color: $primary-color;
+    }
+  }
+}
+
+.Flush-Accordion {
+  .accordion-header {
+    .accordion-button {
+      background-color: $light-success;
+      color: $success-color;
+
+      &.collapsed {
+        background-color: unset;
+      }
+    }
+  }
+}
+
+.icon-accordion {
+  .accordion-header {
+    .accordion-button {
+      background-color: $light-secondary;
+      color: $secondary-color;
+
+      svg {
+        width: 18px;
+        height: 18px;
+        margin-right: 5px;
+      }
+    }
+  }
+}
+
+.outline-accordion {
+  .accordion-header {
+    .accordion-button {
+      background-color: $light-primary;
+      color: $primary-color;
+
+      &.collapsed {
+        background-color: unset;
+      }
+    }
+  }
+}
+
+//rating
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  > span {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 0px;
+  }
+
+  .br-selected {
+    display: block;
+    width: 12px;
+    padding: 5px 0;
+    height: 28px;
+    float: left;
+    background-color: $light-primary;
+    margin: 1px;
+    text-align: center;
+  }
+
+  .br-widget {
+    display: block;
+    width: calc(40px + (60 - 40) * ((100vw - 320px) / (1920 - 320)));
+    height: 8px;
+    float: left;
+    background-color: $light-primary;
+    margin: 1px;
+
+    span {
+      &:first-child {
+        display: flex !important;
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+  }
+
+  .br-current {
+    background-color: $primary-color !important;
+    color: $white !important;
+  }
+
+  .square-number {
+    display: block;
+    width: 30px;
+    height: 30px;
+    float: left;
+    border: 2px solid $light-primary;
+    background-color: var(--white);
+    margin: 2px;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: center;
+    color: $light-primary;
+    font-weight: 600;
+
+    &.active {
+      border: 2px solid $primary-color;
+      color: $primary-color;
+    }
+  }
+
+  &.reverse {
+    .square-number {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  .text-primary {
+    color: $primary-color !important;
+  }
+
+  .text-body {
+    color: $theme-body-font-color;
+  }
+
+  .star {
+    color: #ffa800;
+  }
+
+  &.pill-rating-list {
+    .pill-rating {
+      padding: 7px 15px;
+      background-color: $light-primary;
+      color: var(--theme-deafult);
+      text-decoration: none;
+      font-size: 13px;
+      text-align: center;
+      font-weight: 400;
+    }
+
+    > span {
+      > span {
+        &:first-of-type {
+          .pill-rating {
+            border-top-left-radius: 999px;
+            border-bottom-left-radius: 999px;
+          }
+        }
+
+        &:last-of-type {
+          .pill-rating {
+            border-top-right-radius: 999px;
+            border-bottom-right-radius: 999px;
+          }
+        }
+      }
+    }
+  }
+
+  .current-rating {
+    font-size: 20px;
+    line-height: 1;
+    color: var(--theme-deafult);
+    font-weight: 400;
+  }
+}
+
+// datepicker
+.rmdp-container {
+  width: 100%;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+//header-bookmark
+.page-wrapper {
+  .page-header {
+    .header-wrapper {
+      .nav-right {
+        .bookmark-flip {
+          .bookmark-dropdown {
+            .ProfileCard-realName {
+              .starred {
+                color: #ffaa05 !important;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// react datepicker
+.rmdp-calendar {
+  .rmdp-header {
+    .rmdp-left {
+      .rmdp-arrow {
+        border-color: var(--theme-deafult);
+      }
+    }
+    .rmdp-right {
+      .rmdp-arrow {
+        border-color: var(--theme-deafult);
+      }
+    }
+  }
+  .rmdp-day-picker {
+    .rmdp-day {
+      &.rmdp-today {
+        span {
+          background-color: var(--theme-deafult);
+        }
+      }
+      &.rmdp-selected {
+        span {
+          background-color: var(--theme-deafult);
+        }
+      }
+    }
+    .rmdp-week {
+      .rmdp-week-day {
+        color: var(--theme-deafult);
+      }
+    }
+  }
+}

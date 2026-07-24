@@ -1,0 +1,770 @@
+/**=====================
+    2.30 Table CSS Start
+==========================**/
+
+thead,
+tbody,
+tfoot,
+tr,
+td,
+th {
+	border-color: #dee2e6;
+}
+
+.pills-component {
+	width: 20%;
+}
+
+#row_create {
+	td.highlight {
+		font-weight: 600;
+		color: $primary-color;
+	}
+
+	td.danger {
+		font-weight: 600;
+		color: $danger-color;
+	}
+}
+
+.table {
+	margin-bottom: $table-b-margin;
+
+	> :not(:last-child) {
+		> :last-child {
+			>* {
+				border-bottom-color: $light-gray;
+			}
+		}
+	}
+
+	th,
+	td {
+		padding: $table-padding;
+	}
+
+	&.table-primary {
+		th {
+			color: $white;
+		}
+	}
+
+	thead.bg-primary {
+		tr {
+			th {
+				color: $white;
+			}
+		}
+	}
+
+	th {
+		color: $table-heading-color;
+		font-weight: 500;
+
+		&.f-light {
+			color: var(--chart-text-color);
+			opacity: 0.8;
+		}
+	}
+
+	td {
+		color: $table-row-color;
+	}
+
+	[class*='bg-'] {
+		color: $white;
+	}
+
+	.bg-light {
+		color: $theme-body-font-color;
+	}
+
+	tfoot {
+		font-weight: $table-footer-font-weight;
+	}
+}
+
+.table-dark {
+	th {
+		color: $white;
+	}
+}
+
+.table-inverse {
+	color: $white;
+	background-color: $table-inverse-bg-color;
+
+	th,
+	td {
+		border-color: $white;
+		color: $white;
+	}
+
+	&.table-bordered {
+		border: 0;
+	}
+}
+
+.table[class*='bg-'] {
+
+	th,
+	td {
+		color: $white;
+	}
+}
+
+.table-hover {
+	>tbody {
+		>tr:hover {
+			--bs-table-accent-bg: #f6f6f6;
+		}
+	}
+
+	tbody {
+		tr {
+			&:hover {
+				background-color: rgba($primary-color, 0.1);
+			}
+
+			vertical-align: middle;
+
+			td {
+				svg {
+					width: 30px;
+					height: 30px;
+					padding: 5px;
+					border-radius: 4px;
+					margin-right: 10px;
+
+					[dir="rtl"] & {
+						margin-right: unset;
+						margin-left: 10px;
+					}
+				}
+			}
+		}
+	}
+}
+
+// Table border-bottom removes in particular typography page
+.typography-table {
+	tr {
+		&:last-child {
+			border-bottom: none;
+
+			td {
+				border-bottom: none;
+			}
+		}
+	}
+}
+
+.table-double {
+	border-left: 4px double #dee2e6;
+	border-right: 4px double #dee2e6;
+
+	thead,
+	tbody,
+	tfoot,
+	tr,
+	td,
+	th {
+		border-style: double;
+		border-width: 4px;
+		border-right: 0;
+		border-left: 0;
+	}
+}
+
+.table-dotted {
+	border-left: 2px dotted #dee2e6;
+	border-right: 2px dotted #dee2e6;
+
+	thead,
+	tbody,
+	tfoot,
+	tr,
+	td,
+	th {
+		border-style: dotted !important;
+		border-width: 2px;
+		border-right: 0;
+		border-left: 0;
+	}
+}
+
+.table-dashed {
+	border-left: 2px dashed #dee2e6;
+	border-right: 2px dashed #dee2e6;
+
+	thead,
+	tbody,
+	tfoot,
+	tr,
+	td,
+	th {
+		border-style: dashed !important;
+		border-width: 2px;
+		border-right: 0;
+		border-left: 0;
+	}
+}
+
+//Sizing class
+.table-xl {
+
+	td,
+	th {
+		padding: $table-xl-padding;
+		font-size: $table-xl-font;
+	}
+}
+
+.table-lg {
+
+	td,
+	th {
+		padding: $table-lg-padding;
+		font-size: $table-lg-font;
+	}
+}
+
+.table-de {
+
+	td,
+	th {
+		padding: $table-de-padding;
+	}
+}
+
+.table-sm {
+
+	th,
+	td {
+		padding: $table-sm-padding;
+		font-size: $table-sm-font;
+	}
+}
+
+.table-xs {
+
+	th,
+	td {
+		padding: $table-xs-padding;
+		font-size: $table-xs-font;
+	}
+}
+
+//Table Border
+.table-border-horizontal {
+
+	tr,
+	th,
+	td {
+		border-top: 1px solid $horizontal-border-color;
+		padding: $horizontal-padding;
+	}
+}
+
+.table-border-vertical {
+
+	tr,
+	th,
+	td {
+		border-top: 0;
+		border-right: 1px solid $horizontal-border-color;
+	}
+
+	tr {
+		td {
+			border-bottom: 0;
+
+			&:last-child {
+				border-right: none;
+			}
+		}
+	}
+
+	tbody {
+		tr {
+			th {
+				border-bottom: 0;
+			}
+		}
+	}
+}
+
+.table-bordernone {
+	td {
+		border: none !important;
+	}
+
+	thead {
+		th {
+			border: none !important;
+		}
+	}
+
+	.u-s-tb {
+		padding: 11px;
+	}
+}
+
+.table-striped {
+	tbody {
+		tr {
+			&:nth-of-type(odd) {
+				background-color: var(--light-background);
+				--bs-table-accent-bg: unset;
+			}
+		}
+	}
+}
+
+.table-bordered {
+
+	thead,
+	tbody,
+	tfoot,
+	tr,
+	td,
+	th {
+		border-color: rgba($light-text, 0.3);
+	}
+}
+
+// Rdt tables
+.rdt_Table {
+
+	.rdt_TableHead,
+	.rdt_TableBody {
+		.rdt_TableCol {
+			.sc-eLSjS {
+				&.ggomLY {
+					font-size: 14px;
+					color: $theme-body-sub-title-color;
+				}
+			}
+		}
+
+		.rdt_TableRow {
+			.rdt_TableCell {
+				.form-check {
+					.form-check-input {
+						width: 16px;
+						height: 16px;
+					}
+				}
+
+				&:nth-child(4) {
+					span {
+						font-size: 10.5px;
+					}
+				}
+			}
+		}
+
+		.rdt_TableHeadRow,
+		.rdt_TableRow {
+
+
+			.rdt_TableCol,
+			.rdt_TableCell {
+				padding: 8px 10px;
+
+				span {
+					font-size: 14px;
+				}
+
+				&:nth-child(1) {
+					max-width: 20px;
+
+					.form-check {
+						.form-check-input {
+							&:focus {
+								box-shadow: unset;
+								border-color: var(--recent-dashed-border);
+							}
+						}
+					}
+				}
+
+				&:nth-child(2) {
+					max-width: 200px;
+				}
+
+				&:nth-child(3) {
+					max-width: 808px;
+
+					p {
+						@media (max-width:1560px) {
+							text-overflow: ellipsis;
+							white-space: nowrap;
+							overflow: hidden;
+							width: 385px;
+						}
+
+						@media (max-width:1445px) and (min-width:1296px) {
+							width: 265px;
+						}
+
+						@media (max-width:1295px) and (min-width:1214px) {
+							width: 200px;
+						}
+
+						@media (max-width:1213px) and (min-width:1135px) {
+							width: 170px;
+						}
+					}
+				}
+
+				&:nth-child(4) {
+					max-width: 200px;
+
+					@media (max-width:1170px) and (min-width:1135px) {
+						max-width: 158px;
+					}
+				}
+
+				&:nth-child(5) {
+					max-width: 100px;
+				}
+			}
+		}
+	}
+}
+
+.isdzTY {
+	min-height: 30px !important;
+}
+
+.product-page-width {
+	&.table-borderless {
+		tbody {
+			tr {
+				td {
+					min-width: 100px;
+				}
+			}
+		}
+	}
+}
+
+.checkbox-details {
+	&.checkbox-td-width {
+		tbody {
+			tr {
+				td {
+					.form-check-input {
+						margin-right: 8px;
+					}
+				}
+			}
+		}
+	}
+}
+
+.radio-details {
+	&.radio-first-col-width {
+		tbody {
+			tr {
+				td {
+					.form-check-input {
+						margin-right: 8px;
+
+					}
+				}
+			}
+		}
+	}
+}
+
+.signal-table {
+	&.hoverable-table {
+		tbody {
+			tr {
+				td {
+					>div {
+						display: flex;
+						align-items: center;
+						gap: 8px;
+
+						i {
+							display: flex;
+							justify-content: center;
+							align-items: center;
+
+							svg {
+								margin-right: 0;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+
+.zero-config {
+	.card-body {
+		.rdt_Table {
+
+			.rdt_TableHead,
+			.rdt_TableBody {
+
+				.rdt_TableHeadRow,
+				.rdt_TableRow {
+
+					.rdt_TableCol,
+					.rdt_TableCell {
+						max-width: initial;
+
+						.ggomLY {
+							color: var(--body-font-color);
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+.state-saving {
+	.card-body {
+		.rdt_Table {
+
+			.rdt_TableHead,
+			.rdt_TableBody {
+				.rdt_TableCell {
+					span {
+						font-size: 10.5px;
+					}
+				}
+			}
+		}
+	}
+}
+
+.stock-t-result {
+
+	.rdt_Table {
+
+		.rdt_TableHead,
+		.rdt_TableBody {
+
+			.rdt_TableHeadRow,
+			.rdt_TableRow {
+
+				.rdt_TableCol,
+				.rdt_TableCell {
+					min-width: 280px;
+					max-width: 280px !important;
+					height: 50px;
+
+
+					&:nth-child(4) {
+						span {
+							font-size: 14px;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+.row-create-callback {
+	.form-control {
+		&:focus {
+			border-color: var(--theme-deafult);
+			box-shadow: unset;
+		}
+	}
+
+	.rdt_Table {
+
+		.rdt_TableHead,
+		.rdt_TableBody {
+
+			.rdt_TableHeadRow,
+			.rdt_TableRow {
+
+				.rdt_TableCol,
+				.rdt_TableCell {
+					max-width: initial;
+					font-size: 14px;
+
+					&:last-child {
+
+						.highlight {
+							color: var(--theme-deafult);
+							background-color: transparent !important;
+						}
+
+						.danger {
+							color: $danger-color;
+							background-color: transparent !important;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+.selection-deletion {
+	&.main-selection-deletion {
+		.rdt_Table {
+
+			.rdt_TableHead,
+			.rdt_TableBody {
+
+				.rdt_TableHeadRow,
+				.rdt_TableRow {
+
+					.rdt_TableCol,
+					.rdt_TableCell {
+
+						&:hover {
+							background-color: var(--light-background);
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.rdt_Table {
+
+		.rdt_TableHead {
+			.rdt_TableHeadRow {
+				.rdt_TableCol {
+					.sc-eLSjS {
+						color: var(--body-font-color);
+					}
+				}
+			}
+		}
+
+		.rdt_TableHead,
+		.rdt_TableBody {
+
+			.rdt_TableHeadRow,
+			.rdt_TableRow {
+
+				.rdt_TableCol,
+				.rdt_TableCell {
+					font-size: 14px;
+					max-width: initial;
+
+					.badge {
+						font-size: 10.5px;
+					}
+				}
+			}
+		}
+	}
+}
+
+.custom-filter {
+	.dataTables_wrapper {
+		width: auto;
+
+		.dataTables_filter {
+			tr {
+
+				td {
+					padding: 6px;
+					border: unset;
+
+					&:first-child {
+						min-width: 28px;
+						max-width: 28px;
+					}
+
+					&:last-child {
+						.form-control {
+							width: 325px;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.rdt_Table {
+		border: 1px solid $light-semi-gray;
+		margin-top: 14px;
+
+		.rdt_TableBody,
+		.rdt_TableHead {
+
+			.rdt_TableHeadRow,
+			.rdt_TableRow {
+
+				.rdt_TableCell,
+				.rdt_TableCol {
+					background-color: $auth-bg-color;
+
+					@media (max-width:1555px) {
+						&:nth-child(3) {
+							max-width: 125px;
+							min-width: 125px;
+						}
+
+						&:nth-child(4) {
+							max-width: 80px;
+							min-width: 80px;
+						}
+					}
+
+				}
+			}
+
+			.rdt_TableRow {
+				&:nth-child(odd) {
+					.rdt_TableCell {
+						&:first-child {
+							background-color: var(--white);
+						}
+					}
+				}
+
+				&:nth-child(2n) {
+					.rdt_TableCell {
+						&:nth-child(n+2) {
+							background-color: var(--white);
+						}
+					}
+				}
+			}
+
+			.rdt_TableCell {
+				font-size: 14px;
+
+				&:nth-child(n+2) {
+					background-color: $auth-bg-color;
+				}
+			}
+		}
+	}
+}
+
+.main-source-data {
+	.rdt_Table {
+
+		.rdt_TableHead,
+		.rdt_TableBody {
+			.rdt_TableCell {
+				span {
+					font-size: 10.5px;
+				}
+			}
+		}
+	}
+}
+
+/**=====================
+    2.30 Table CSS Ends
+==========================**/
